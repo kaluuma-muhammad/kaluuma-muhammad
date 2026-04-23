@@ -1,4 +1,4 @@
-### Hi there 👋, I am a passionate software engineer with a deep interest in artificial intelligence, machine learning, and building innovative software solutions. From developing intelligent applications to exploring cutting-edge AI frameworks, I thrive on solving complex problems through technology.
+### Self-Taught Software Developer skilled in developing scalable applications through the use of Flutter, Laravel(PHP), Golang, and Vue.js. Experienced in backend architecture, APIs, and development.
 
 ## Find me on
 
