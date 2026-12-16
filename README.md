@@ -12,7 +12,7 @@ I'm naturally curious, open to new ideas, and committed to continuous learning. 
 
 - **Languages:** Go, PHP, Python, JavaScript, C/C++
 - **Backend:** Laravel, Go, REST APIs, Backend Architecture
-- **Frontend:** Vue.js
+- **Frontend:** Vue.js, Next.js
 - **Mobile:** Flutter
 - **Tools & Technologies:** Docker, Git, PostgreSQL, MySQL
 
