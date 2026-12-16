@@ -10,7 +10,7 @@ I'm naturally curious, open to new ideas, and committed to continuous learning. 
 
 ### What I Work With
 
-- **Languages:** Go, PHP, Python, JavaScript, C/C++
+- **Languages:** Go, PHP, Python, JavaScript
 - **Backend:** Laravel, Go, REST APIs, Backend Architecture
 - **Frontend:** Vue.js, Next.js
 - **Mobile:** Flutter
